@@ -65,6 +65,10 @@ Total | 41,156 | 174 | 334 | 33,394 | 2,828
 ## Reflection
 
 > Compare your minimap2 mapping stats from the lab (chromosome 9 only) against the whole-genome run. Which stats are red flags now that you have something to compare them to? Cite the actual numbers.
+Comparing the minimap2 statistics of the chromosome 9 lab to the whole genome makes the chromosome 9 mapping seem significantly less reliable. My biggest concern when comparing the chromosome 9 run to the whole genome run is the error rate. The error rate for the whole genome is 4.92%, while for chr. 9 it is 12.35%. 
+Another red flag is the number of non-primary and supplementary alignments. Chromosome 9 had 6,204,293 non-primary alignments and 4,331,364 supplementary alignments, while the whole genome has 1,255,712 and 734,111 of the same, respectively. This shows that the chromosome 9 mapping had many, many more reads that may have unresolved alternate genomic locations or repetitions that made it difficult to map reads. Chromosome 9 also had many more reads with mapping quality zero (MQ0) (10,973 versus 2,101 for the whole genome), showing more unresolved reads. 
+The much higher CIGAR mapping value for the whole genome (32,050,847,037) than for chromosome 9 (17,978,443,922) also shows an issue in read alignment.
+
 
 > How many SV calls on chromosome 9 did we get in lab, and how many do you get on chromosome 9 when you map to the whole genome? Break the comparison down by SV type. How do you interpret the change?
 
