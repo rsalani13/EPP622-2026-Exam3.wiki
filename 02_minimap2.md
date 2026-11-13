@@ -57,6 +57,8 @@ BAM stats path: ` /lustre/isaac24/proj/UTK0505/rsalani/exam3/analyses/minimap2/C
 
 ## Bam Stats
 
+Whole Genome BAM statistics
+
 Statistic | Value
 -- | --
 Raw total sequences | 2,172,689
