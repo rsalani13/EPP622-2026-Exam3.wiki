@@ -70,4 +70,14 @@ VCF stats path: ` /lustre/isaac24/proj/UTK0505/rsalani/exam3/analyses/cutesv/Che
 
 ## VCF stats:
 
-words
+Whole-genome VCF statistics
+Size range | Deletions | Duplications | Inversions | Insertions | Translocations | Unknown
+-- | -- | -- | -- | -- | -- | --
+0–50 bp | 14,986 | 0 | 0 | 12,933 | 2,828 | 0
+50–100 bp | 9,232 | 0 | 0 | 8,181 | 0 | 0
+100–1,000 bp | 9,570 | 8 | 103 | 8,405 | 0 | 0
+1,000–10,000 bp | 5,589 | 79 | 97 | 3,731 | 0 | 0
+10,000+ bp | 1,779 | 87 | 134 | 144 | 0 | 0
+Total | 41,156 | 174 | 334 | 33,394 | 2,828 | 0
+Total SVs |   |   |   |   |   | 77,886
+
