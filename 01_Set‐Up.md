@@ -1,5 +1,5 @@
 ## Option 1 - Structural Variation
-# Re-do the Cher Brave SV workflow from lab, but against the whole genome instead of chromosome 9 alone, and interpret what changes.
+** Re-do the Cher Brave SV workflow from lab, but against the whole genome instead of chromosome 9 alone, and interpret what changes.**
 
 To set-up, navigate to (pre-made) exam3 directory
 ```
