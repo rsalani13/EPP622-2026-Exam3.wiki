@@ -14,3 +14,7 @@ cd cutesv
 ```
 SCRRIPT
 ```
+
+VCF stats path: ` path `
+
+## VCF stats:
