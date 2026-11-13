@@ -79,6 +79,7 @@ Average quality | 80.7
 <details>
 
 <summary>Whole-genome BAM statistics – Additional metrics</Summary>
+
 Statistic | Value
 -- | --
 Is sorted | 1 (Yes)
@@ -104,4 +105,5 @@ Outward oriented pairs | 0
 Pairs with other orientation | 0
 Pairs on different chromosomes | 0
 Percentage of properly paired reads | 0.0%
+
 </details>
