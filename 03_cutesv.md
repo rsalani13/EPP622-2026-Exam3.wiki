@@ -72,7 +72,7 @@ VCF stats path: ` /lustre/isaac24/proj/UTK0505/rsalani/exam3/analyses/cutesv/Che
 
 Whole-genome VCF statistics
 Size range | Deletions | Duplications | Inversions | Insertions | Translocations
--- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- 
 0–50 bp | 14,986 | 0 | 0 | 12,933 | 2,828 
 50–100 bp | 9,232 | 0 | 0 | 8,181 | 0 
 100–1,000 bp | 9,570 | 8 | 103 | 8,405 | 0 
