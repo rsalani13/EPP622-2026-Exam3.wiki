@@ -1,4 +1,4 @@
-###Detecting structural variation with cutesv
+## Detecting structural variation with cutesv
 
 Navigate back to /exam3/analyses and make a new directory
 ```
