@@ -57,4 +57,51 @@ BAM stats path: ` /lustre/isaac24/proj/UTK0505/rsalani/exam3/analyses/minimap2/C
 
 ## Bam Stats
 
-words
+Statistic | Value
+-- | --
+Raw total sequences | 2,172,689
+Filtered sequences | 0
+Sequences | 2,172,689
+Reads mapped | 2,170,659
+Reads unmapped | 2,030
+Reads MQ0 (mapping quality 0) | 2,101
+Non-primary alignments | 1,255,712
+Supplementary alignments | 734,111
+Total length | 32,298,442,753 bp
+Bases mapped | 32,277,981,506 bp
+Bases mapped (CIGAR) | 32,050,847,037 bp
+Mismatches | 1,577,390,090
+Error rate | 4.92%
+Average length | 14,866 bp
+Maximum length | 52,767 bp
+Average quality | 80.7
+
+<details>
+
+<summary>Whole-genome BAM statistics – Additional metrics</Summary>
+Statistic | Value
+-- | --
+Is sorted | 1 (Yes)
+1st fragments | 2,172,689
+Last fragments | 0
+Reads mapped and paired | 0
+Reads properly paired | 0
+Reads paired | 0
+Reads duplicated | 0
+Reads QC failed | 0
+Total first fragment length | 32,298,442,753 bp
+Total last fragment length | 0 bp
+Bases trimmed | 0
+Bases duplicated | 0
+Average first fragment length | 14,866 bp
+Average last fragment length | 0 bp
+Maximum first fragment length | 52,767 bp
+Maximum last fragment length | 0 bp
+Insert size average | 0
+Insert size standard deviation | 0
+Inward oriented pairs | 0
+Outward oriented pairs | 0
+Pairs with other orientation | 0
+Pairs on different chromosomes | 0
+Percentage of properly paired reads | 0.0%
+</details>
