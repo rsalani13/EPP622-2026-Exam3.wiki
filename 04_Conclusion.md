@@ -25,7 +25,8 @@ Average quality | 80.7 | 80.7
 
 
 ### VCF stats comparison
-Sum of all bp sizes
+
+__Chr. 9 versus Whole Genome__
 Statistic | Chr. 9 | Whole Genome
 -- | -- | --
 Deletions | 15,608 | 41,156
@@ -35,7 +36,9 @@ Insertions | 13,754 | 33,394
 Translocations | 0 | 2,828
 Total structural variants | 30,095 | 77,886
 
-Ch. 9 Stats by fragment size
+
+
+__Chr. 9 Stats by fragment size__
 
 Size range | Deletions | Duplications | Inversions | Insertions | Translocations 
 -- | -- | -- | -- | -- | -- 
@@ -47,6 +50,15 @@ Size range | Deletions | Duplications | Inversions | Insertions | Translocations
 Total | 15,608 | 529 | 204 | 13,754 | 0 
 
 
+__Whole-genome stats by fragment size__
+Size range | Deletions | Duplications | Inversions | Insertions | Translocations
+-- | -- | -- | -- | -- | -- 
+0–50 bp | 14,986 | 0 | 0 | 12,933 | 2,828
+50–100 bp | 9,232 | 0 | 0 | 8,181 | 0 
+100–1,000 bp | 9,570 | 8 | 103 | 8,405 | 0 
+1,000–10,000 bp | 5,589 | 79 | 97 | 3,731 | 0 
+10,000+ bp | 1,779 | 87 | 134 | 144 | 0 
+Total | 41,156 | 174 | 334 | 33,394 | 2,828 
 
 
 
