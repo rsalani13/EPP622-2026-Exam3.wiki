@@ -15,3 +15,7 @@ SCRIPT
 
 
 BAM stats path: ` path `
+
+## Bam Stats
+
+words
