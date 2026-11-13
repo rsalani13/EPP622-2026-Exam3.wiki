@@ -6,4 +6,11 @@ cd ../
 mkdir cutesv
 cd cutesv
 ```
-Nano cutie.sh
+
+
+`nano cutie.sh`
+
+
+```
+SCRRIPT
+```
