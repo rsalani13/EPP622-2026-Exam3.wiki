@@ -12,3 +12,6 @@ Use CherBrave3.trimmed.fq.gz as the input for minimap2 and map it against AppSpr
 ```
 SCRIPT
 ```
+
+
+BAM stats path: ` path `
