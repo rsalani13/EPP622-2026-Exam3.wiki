@@ -73,6 +73,19 @@ The much higher CIGAR mapping value for the whole genome (32,050,847,037) than f
 
 > How many SV calls on chromosome 9 did we get in lab, and how many do you get on chromosome 9 when you map to the whole genome? Break the comparison down by SV type. How do you interpret the change?
 
+The SV calls for chromosome 9 mapped independently versus when chromosome 9 mapped along with the whole genome are shown below: 
+
+__Chr. 9 alone versus Chr. 9 on Whole Genome__
+Statistic | Chr. 9 | Whole Genome Chr. 9
+-- | -- | --
+Deletions | 15,608 | 3,349
+Duplications | 529 | 13
+Inversions | 204 | 19
+Insertions | 13,754 | 2,573
+Translocations | 0 | 84
+Total structural variants | 30,095 | 6,038
+
+Each of these statistics show the importance of having a complete view of the data when mapping genomes for structural variation. Very significant decreases in deletions, duplications, and inversions suggest that many of the initial calls were due to ambiguous read alignments and incorrect mapping due to insufficient reference content. The increase in translocations is expected because translocations are, by definition, between chromosomes. These can not be found when only mapping a single chromosome.
 
 
 > This result is surprising. We normally map long reads to a complete reference, but can you think of a situation where you would only have a partial reference? Would this level of mismapping lead you to an incorrect conclusion in that situation? There is no single right answer — give a well-reasoned perspective.
