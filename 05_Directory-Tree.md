@@ -1,6 +1,9 @@
-## Directory Tree
+## Directory Tree ##
+
 > I just think its neat
-https://media.tenor.com/eHIRFWRKeQoAAAAe/marge-i-just-think-theyre-neat.png
+
+![](https://media.tenor.com/eHIRFWRKeQoAAAAe/marge-i-just-think-theyre-neat.png)
+
 Exam 3 directory: 
 .
 ├── analyses
