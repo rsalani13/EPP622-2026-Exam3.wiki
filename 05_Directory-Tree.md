@@ -5,6 +5,7 @@
 ![](https://media.tenor.com/eHIRFWRKeQoAAAAe/marge-i-just-think-theyre-neat.png)
 
 Exam 3 directory: 
+```
 .
 ├── analyses
 │   ├── cutesv
@@ -36,3 +37,4 @@ Exam 3 directory:
             └── CherBrave3.fq.gz
 
 8 directories, 20 files
+```
