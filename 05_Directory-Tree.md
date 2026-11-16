@@ -2,7 +2,6 @@
 
 > I just think its neat
 
-![](https://media.tenor.com/eHIRFWRKeQoAAAAe/marge-i-just-think-theyre-neat.png)
 
 Exam 3 directory: 
 ```
@@ -38,3 +37,5 @@ Exam 3 directory:
 
 8 directories, 20 files
 ```
+
+![](https://media.tenor.com/eHIRFWRKeQoAAAAe/marge-i-just-think-theyre-neat.png)
