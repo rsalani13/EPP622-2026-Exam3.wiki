@@ -90,3 +90,4 @@ Each of these statistics show the importance of having a complete view of the da
 
 > This result is surprising. We normally map long reads to a complete reference, but can you think of a situation where you would only have a partial reference? Would this level of mismapping lead you to an incorrect conclusion in that situation? There is no single right answer — give a well-reasoned perspective.
 
+You may only have a partial reference when working with limited DNA, like in the field of paleogenomics. Alternatively, procedures like RNA-seq experiments may only use a partial reference that targets the genes of interest. This level of mismapping could easily lead to incorrect conclusions depending on the objective of the research. Gene expression levels could be misestimated because of reads from similar genes or transcripts mapped to the wrong location. 
